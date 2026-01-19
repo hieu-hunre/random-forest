@@ -1,0 +1,14 @@
+# .gitignore
+.venv/
+__pycache__/
+*.pyc
+
+# Chặn các file dữ liệu nặng
+data/*.tif
+data/*.xml
+output/*.tif
+output/*.xml
+output/*.png
+
+# Chặn file cấu hình IDE
+.idea/
